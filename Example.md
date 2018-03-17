@@ -2,6 +2,7 @@
 ## h2
 ### h3
 [Markdownで行こう！](https://gist.github.com/wate/7072365)  
+[HUGOでブログ作成](https://chanmitsu55.github.io/2017/12/25/2017-12-25-create-blog-by-hugo/)  
 **bold**  
 _italic_  
 `sorce code`
